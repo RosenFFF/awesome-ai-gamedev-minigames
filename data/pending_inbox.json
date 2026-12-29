@@ -1,0 +1,20 @@
+{
+  "last_scan_at": "2026-12-29T10:49:56Z",
+  "reserved_slots": [
+    {
+      "slot_id": "GM-01",
+      "category": "wechat-douyin-minigames",
+      "topic": "微信小游戏软著快速申请材料模板与首包体积压缩 (<4MB) 自动化脚本",
+      "status": "待补充",
+      "notes": "解决个人开发者首次上架最常见的卡点"
+    },
+    {
+      "slot_id": "GM-02",
+      "category": "ai-2d-sprites-pixelart",
+      "topic": "八方向角色行走图帧序列一致性 ComfyUI 像素画工作流",
+      "status": "待补充",
+      "notes": "精准对齐调色板与透明通道切图"
+    }
+  ],
+  "auto_discovered": []
+}

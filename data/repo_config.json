@@ -1,0 +1,21 @@
+{
+  "repo_key": "gamedev",
+  "owner": "RosenFFF",
+  "repo_name": "awesome-ai-gamedev-minigames",
+  "repo_url": "https://github.com/RosenFFF/awesome-ai-gamedev-minigames",
+  "pages_url": "https://rosenfff.github.io/awesome-ai-gamedev-minigames/",
+  "title": "Awesome AI GameDev, WeChat/Web Mini-Games & Indie Game Monetization",
+  "subtitle": "AI 独立游戏、微信/抖音小游戏与海外 Web H5 游戏变现全景库：开源引擎 (Godot/Phaser/Three.js)、游戏 Coding MCP、AI 像素美术/3D/音乐生成、IAA 激励广告与 Steam/Poki 发行",
+  "github_description": "AI 游戏开发与小游戏变现全景知识库：Godot/Phaser/PixiJS/Bevy 开源引擎、Blender/Godot/Unity MCP、AI 2D 像素精灵/骨骼动画/3D 资产/音效生成、微信抖音小游戏流量主与 Poki/CrazyGames/Steam 发行变现（含可视化门户与定时更新）",
+  "topics": [
+    "gamedev",
+    "godot",
+    "phaser",
+    "minigame",
+    "indie-game",
+    "ai-game",
+    "webgl",
+    "awesome-list"
+  ],
+  "overview_mermaid": "flowchart LR\n    E[\"01 轻量开源游戏引擎<br>Godot / Phaser / Three.js\"] --> A[\"02 AI 编码与资产管线<br>引擎 MCP / 像素立绘 / 3D / 音效\"] --> P[\"03 多端小游戏封装<br>微信/抖音小游戏 / H5 / Steam\"] --> M[\"04 广告内购与发行变现<br>IAA 激励视频 / Poki / 游戏模板\"]"
+}

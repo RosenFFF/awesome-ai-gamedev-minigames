@@ -1,0 +1,17 @@
+[
+  {
+    "label": "Godot & Game Engine MCP",
+    "query": "godot mcp OR unity mcp OR ai game generator stars:>80 pushed:>2025-06-01",
+    "target_category": "game-engine-mcp-coding"
+  },
+  {
+    "label": "HTML5 & Web Game Engines",
+    "query": "html5 game engine typescript webgpu phaser kaplay stars:>200 pushed:>2025-06-01",
+    "target_category": "html5-web-game-engines"
+  },
+  {
+    "label": "Open Source Indie Games",
+    "query": "godot open source game OR roguelike phaser game stars:>200 pushed:>2025-06-01",
+    "target_category": "opensource-complete-games"
+  }
+]
